@@ -1,0 +1,3 @@
+If the [Customer](Customer) accepts the final product after the gated process is complete, and the [Audit](Auditing)s have completed successfully, the Payout release begins. Starting at the main project contract, the payout is provided successively through the architectural hierarchy until all components are holding payout.
+
+When all components are holding payout and their gates are marked complete, the payout can be given to the owner of each component, and the component contract deleted.
