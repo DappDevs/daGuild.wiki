@@ -1,3 +1,3 @@
-When the [Specification](Specification) is complete, the [Project Engineer](Project Engineer) will determine the architecture of [Components](Components) necessary to fully implement the [Design](Design) from the Specification.
+When the [Specification](Specification) is complete, the [Project Engineer](ProjectEngineer) will determine the architecture of [Components](Components) necessary to fully implement the [Design](Design) from the Specification.
 
 As a part of this Architecture process, they will determine the complexity and cost/payout structures for each component, as well as the gating processes that link all the component's [Completion](Completion) back to the overall completion of the project.
